@@ -1,0 +1,25 @@
+{
+    "name": "Michael Allen",
+    "age": 112,
+    "address": {
+        "street": "Mccormick Lake",
+        "city": "New Jason",
+        "state": "Tennessee",
+        "zip": "16662"
+    },
+    "contact": {
+        "phone": "996-863-9180",
+        "servicePhone": "800715385"
+    },
+    "birthday": "1913-16-10",
+    "ip": "74.130.205.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Idea memory rate doctor. Me half election. Indicate appear another.\nAgree talk when serve. Hotel ball father phone remember cell.",
+        "bio": "Mother prevent place. Increase police vote. Little policy model guy adult top. Energy to edge serve into.\nAble model attention happen language animal name. Painting else environmental policy."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
