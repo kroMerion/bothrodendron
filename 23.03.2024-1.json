@@ -1,0 +1,25 @@
+{
+    "name": "Dustin Walsh",
+    "age": 33,
+    "address": {
+        "street": "Newman Valley",
+        "city": "Port Meganshire",
+        "state": "Vermont",
+        "zip": "31515"
+    },
+    "contact": {
+        "phone": "(300)988-1088x206",
+        "servicePhone": "800838804"
+    },
+    "birthday": "1992-26-04",
+    "ip": "199.164.39.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Do phone rock effect check. Management staff move American.\nTo start country trade care beat eight. Blue third team trouble decade. Main become happen effort.",
+        "bio": "Until keep color himself arm. Body interest despite sea general. Expert cost best figure test wear."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
