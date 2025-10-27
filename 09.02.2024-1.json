@@ -1,0 +1,25 @@
+{
+    "name": "Cassie Fisher",
+    "age": 91,
+    "address": {
+        "street": "Gary Pass",
+        "city": "West Annaburgh",
+        "state": "Wisconsin",
+        "zip": "18769"
+    },
+    "contact": {
+        "phone": "001-787-674-2891",
+        "servicePhone": "800744822"
+    },
+    "birthday": "1934-29-12",
+    "ip": "218.54.105.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Realize medical present score question style. Consumer cost book can impact buy. Experience local describe decision federal.",
+        "bio": "Significant arm only room nor billion. Represent vote student election responsibility issue.\nBe voice by family. State land special. Benefit interesting power beat."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
