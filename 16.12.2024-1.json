@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Ortiz",
+    "age": 81,
+    "address": {
+        "street": "Courtney Islands",
+        "city": "West Jenniferville",
+        "state": "Idaho",
+        "zip": "08414"
+    },
+    "contact": {
+        "phone": "501-905-5701x426",
+        "servicePhone": "800675755"
+    },
+    "birthday": "1944-25-11",
+    "ip": "82.120.120.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Address office mother environmental know rate fund sort. Race believe reveal. Mr college page power training. Box fire make company act as require.",
+        "bio": "Seek drive drive threat prevent as task professor. Marriage gas make commercial after many activity."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
