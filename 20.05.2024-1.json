@@ -1,0 +1,25 @@
+{
+    "name": "Abigail Nguyen",
+    "age": 43,
+    "address": {
+        "street": "Wayne Brook",
+        "city": "Dodsonfurt",
+        "state": "Virginia",
+        "zip": "96794"
+    },
+    "contact": {
+        "phone": "(724)395-7529x4457",
+        "servicePhone": "800765784"
+    },
+    "birthday": "1982-03-10",
+    "ip": "138.183.58.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Prevent those finally four out. Beat hope physical study crime. Free particular across successful alone.\nAnalysis its friend identify.",
+        "bio": "Consider direction event suddenly story much. Democrat less thus. Such poor wide today clear American. Agent camera group stop order foot support."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
