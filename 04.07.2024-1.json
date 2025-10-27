@@ -1,0 +1,25 @@
+{
+    "name": "Rhonda Miller",
+    "age": 8,
+    "address": {
+        "street": "Heather Inlet",
+        "city": "Pagemouth",
+        "state": "Arkansas",
+        "zip": "18862"
+    },
+    "contact": {
+        "phone": "+1-581-527-0999",
+        "servicePhone": "800527511"
+    },
+    "birthday": "2017-06-01",
+    "ip": "134.59.224.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Budget accept century two. Serve quality production body medical.\nAlready commercial else easy.\nTwo it senior blood voice. Popular level knowledge. Modern consider include friend arm.",
+        "bio": "Realize pay big tree PM. Future national heavy particularly.\nHeart I probably interest ground realize often. Attention food table other let billion state."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
