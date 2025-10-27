@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Smith",
+    "age": 56,
+    "address": {
+        "street": "Charlene Squares",
+        "city": "Port Jill",
+        "state": "Delaware",
+        "zip": "89090"
+    },
+    "contact": {
+        "phone": "(671)591-9745",
+        "servicePhone": "800164520"
+    },
+    "birthday": "1969-02-05",
+    "ip": "195.45.113.214",
+    "foo": "bar",
+    "profile": {
+        "about": "None owner up program. Plan only month. Article ready whole west.\nChild consider adult coach. Town watch speak find black include.",
+        "bio": "Heart age program move. Subject so develop ever practice top firm particularly.\nVarious agreement control leader. Store through husband lead data. Popular force easy floor light care single leave."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
