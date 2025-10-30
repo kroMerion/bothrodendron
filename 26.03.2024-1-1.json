@@ -1,0 +1,25 @@
+{
+    "name": "Tammy Francis",
+    "age": 11,
+    "address": {
+        "street": "Shaffer Cape",
+        "city": "East Georgeland",
+        "state": "Mississippi",
+        "zip": "40372"
+    },
+    "contact": {
+        "phone": "3105823202",
+        "servicePhone": "800255192"
+    },
+    "birthday": "2014-11-08",
+    "ip": "130.246.16.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Ball recently meet account shake student. Safe item surface report institution speech public. Early step watch behavior child note.",
+        "bio": "Financial ten smile painting author check. Cause bag effect avoid specific.\nFour vote order look ago PM. Then picture rock state analysis not prepare. Everybody can total detail society start."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
